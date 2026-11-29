@@ -1,20 +1,4 @@
 {
-  "updated": 1795954399,
-  "plugins": [
-    {
-      "id": "AI自检",
-      "name": "AI自检",
-      "author": "admin",
-      "desc": "AI 卡片一键发布自检",
-      "version": "1.0.0",
-      "tags": [
-        "测试"
-      ],
-      "file": "market/plugins/AI自检.zip",
-      "size": 485,
-      "sha256": "f467fc59338436093d1f963a747de97d205834db7ff1b9f46cd784f329ab088e",
-      "created": 1795954348,
-      "updated": 1795954348
-    }
-  ]
+  "updated": 1795954402,
+  "plugins": []
 }
