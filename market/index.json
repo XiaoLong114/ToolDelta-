@@ -1,4 +1,20 @@
 {
-  "updated": 1795954402,
-  "plugins": []
+  "updated": 1795955639,
+  "plugins": [
+    {
+      "id": "进服广播",
+      "name": "进服广播",
+      "author": "ss",
+      "desc": "实现类式插件「进服广播」：监听 ListenPlayerJoin，玩家进服时用 game_ctrl.say_to(\"@a\", ...) 向全体玩家广播进服消息；已附 README.md 说明用途、使用方式与注意事项，py_compile 校验通过。",
+      "version": "1.0.0",
+      "tags": [
+        "类式插件"
+      ],
+      "file": "market/plugins/进服广播.zip",
+      "size": 1167,
+      "sha256": "b26346c22c5a68d562666eda410c608122e77a8b015e556dd367aa97b1733e39",
+      "created": 1795955637,
+      "updated": 1795955637
+    }
+  ]
 }
