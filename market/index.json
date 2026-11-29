@@ -1,5 +1,5 @@
 {
-  "updated": 1795954349,
+  "updated": 1795954399,
   "plugins": [
     {
       "id": "AI自检",
@@ -15,22 +15,6 @@
       "sha256": "f467fc59338436093d1f963a747de97d205834db7ff1b9f46cd784f329ab088e",
       "created": 1795954348,
       "updated": 1795954348
-    },
-    {
-      "id": "市场自检",
-      "name": "市场自检",
-      "author": "admin",
-      "desc": "XL面板插件市场连通性自检，安装后只打印一句话，验证完可直接删除",
-      "version": "0.1.0",
-      "tags": [
-        "测试",
-        "自检"
-      ],
-      "file": "market/plugins/市场自检.zip",
-      "size": 816,
-      "sha256": "63434b2f85e18c6fbb064f8629a57558dad0a54a24d5c8b25b5161065e3b3121",
-      "created": 1795954290,
-      "updated": 1795954290
     }
   ]
 }
