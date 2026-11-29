@@ -1,5 +1,5 @@
 {
-  "updated": 1795955980,
+  "updated": 1795956103,
   "plugins": [
     {
       "id": "进服广播",
@@ -15,21 +15,6 @@
       "sha256": "b26346c22c5a68d562666eda410c608122e77a8b015e556dd367aa97b1733e39",
       "created": 1795955637,
       "updated": 1795955637
-    },
-    {
-      "id": "安装自检",
-      "name": "安装自检",
-      "author": "admin",
-      "desc": "验证市场一键安装到实例，验证完可删",
-      "version": "0.0.1",
-      "tags": [
-        "测试"
-      ],
-      "file": "market/plugins/安装自检.zip",
-      "size": 430,
-      "sha256": "34d6fd854d1bedfa37e201aa1e560c63ea8d4d85936d0ae8a1fb98546d785b89",
-      "created": 1795955980,
-      "updated": 1795955980
     }
   ]
 }
