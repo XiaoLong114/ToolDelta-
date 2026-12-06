@@ -1,6 +1,21 @@
 {
-  "updated": 1795956103,
+  "updated": 1796520921,
   "plugins": [
+    {
+      "id": "进服说嗨",
+      "name": "进服说嗨",
+      "author": "admin",
+      "desc": "",
+      "version": "1.0.0",
+      "tags": [
+        "类式插件"
+      ],
+      "file": "market/plugins/进服说嗨.zip",
+      "size": 1135,
+      "sha256": "164e6318d293d51186e901dcaf0428fe69f3e73b71b0570a2414fb38b0826688",
+      "created": 1796520919,
+      "updated": 1796520919
+    },
     {
       "id": "进服广播",
       "name": "进服广播",
